@@ -21,10 +21,9 @@
 
 ### 👨‍💻 About Me
 - 🎓 **Graduate in Programming** from **Universidad Tecnológica Nacional (UTN-FRA)** *(GPA: 8.55/10)*, based in Buenos Aires, Argentina.
-- 🎓 **Recently started** a bachelor’s degree program in Data Science at the University of Buenos Aires (UBA) also based in Buenos Aires, Argentina.
-- 📊 Focused on **Data Analysis, Machine Learning, and Full-Stack Software Development**, combining process automation with scalable web architectures.
+- 📊 Focused on **Data Analysis, Machine Learning, and Full-Stack Software Development**, combining process automation with scalable backend architectures.
 - 🌐 **Languages:** Native Spanish | Upper-Intermediate English (**B2**).
-- 🚀 Open to **Junior Developer**, **Data Analyst**, or **Internship** opportunities where I can build practical, data-driven solutions.
+- 🚀 Open to **Junior Developer**, **Backend/Full-Stack**, or **Data Analyst** roles where I can build practical, data-driven solutions.
 
 ---
 
@@ -47,7 +46,7 @@
 
 **Databases, DevOps & Tools**
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,git,github,linux&theme=dark" alt="Databases and Tools" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,docker,git,github,linux&theme=dark" alt="Databases and Tools" />
   <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
 </p>
@@ -60,6 +59,18 @@
   <table>
     <tr>
       <td width="50%" valign="top">
+        <h3 align="center">🏮 Jardín Imperial — Restaurant & Delivery System (Thesis)</h3>
+        <p align="center">
+          <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+          <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+          <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
+          <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white"/>
+          <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+        </p>
+        <p align="center"><em><strong>Backend Developer:</strong> Architected REST APIs, relational schemas, role-based access control, dine-in/delivery workflows, PDF invoicing (PDFKit), Brevo email alerts, and Expo push notifications.</em></p>
+        <p align="center"><a href="https://github.com/GrupoLambda-2026" target="_blank"><strong>🔗 View Organization / Repo</strong></a></p>
+      </td>
+      <td width="50%" valign="top">
         <h3 align="center">🌐 Aura — Full-Stack Social Network</h3>
         <p align="center">
           <img src="https://img.shields.io/badge/Angular_21-DD0031?style=flat-square&logo=angular&logoColor=white"/>
@@ -70,6 +81,8 @@
         <p align="center"><em>Full-stack social platform featuring an interactive feed, likes/comments system, PWA support, and a real-time admin analytics dashboard.</em></p>
         <p align="center"><a href="https://github.com/SantinoCasado"><strong>🔗 View Repository</strong></a></p>
       </td>
+    </tr>
+    <tr>
       <td width="50%" valign="top">
         <h3 align="center">🧬 Cancer Cell Malignancy Predictor</h3>
         <p align="center">
@@ -80,18 +93,6 @@
         </p>
         <p align="center"><em>Supervised Machine Learning classification model to predict tumor malignancy from cellular features, including EDA, data cleaning, and metric evaluation.</em></p>
         <p align="center"><a href="https://github.com/SantinoCasado"><strong>🔗 View Repository</strong></a></p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <h3 align="center">🖥️ Interactive Retro OS Portfolio</h3>
-        <p align="center">
-          <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
-          <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-          <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
-        </p>
-        <p align="center"><em>Windows XP/7-inspired web portfolio with draggable window management, bilingual support (ES/EN), project search engine, and playable classic games.</em></p>
-        <p align="center"><a href="https://portafolio-casado-santino.vercel.app/" target="_blank"><strong>🚀 Live Demo</strong></a> • <a href="https://github.com/SantinoCasado"><strong>🔗 Repo</strong></a></p>
       </td>
       <td width="50%" valign="top">
         <h3 align="center">🚗 Vehicle Inventory Management System</h3>
@@ -112,8 +113,11 @@
 ### 📊 GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SantinoCasado&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SantinoCasado&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SantinoCasado&theme=radical" alt="Profile Details" />
+</div>
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SantinoCasado&theme=radical" alt="Repos per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SantinoCasado&theme=radical" alt="Stats" />
 </div>
 
 <br>

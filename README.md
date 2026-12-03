@@ -1,4 +1,4 @@
-![MasterHead](https://user-images.githubusercontent.com/70682152/196581060-0e3cc3d2-93e3-4108-82ea-920de5bcece4.gif)
+![MasterHead](blob:https://gemini.google.com/23927933-8c03-4714-bb7b-30caf9a4da49)
 
 <div align="center">
   <h1>Hi 👋, I'm Santino Casado</h1>

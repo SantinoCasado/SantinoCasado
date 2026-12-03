@@ -1,4 +1,4 @@
-![MasterHead](blob:https://gemini.google.com/23927933-8c03-4714-bb7b-30caf9a4da49)
+![MasterHead](https://68.media.tumblr.com/61d4fea89f86eb4cb5a7e616d9cd4832/tumblr_owi25v6uAo1r4gsiio1_1280.gif)
 
 <div align="center">
   <h1>Hi 👋, I'm Santino Casado</h1>

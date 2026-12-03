@@ -1,14 +1,15 @@
 ![MasterHead](https://user-images.githubusercontent.com/90236635/232446433-d5540fa2-fe28-4bb8-b929-cdb51fe61336.gif)
 
 <div align="center">
-  <h1>Hello 👋, I'm Santino Casado</h1>
+  <h1>Hi 👋, I'm Santino Casado</h1>
+  <p><strong>University Programming Technician (UTN) | Data Science & Full-Stack Developer</strong></p>
 
   <p>
+    <a href="https://portafolio-casado-santino.vercel.app/" target="_blank">
+      <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0078D7?style=for-the-badge&logo=windows&logoColor=white" />
+    </a>
     <a href="https://www.linkedin.com/in/santino-casado-1841902aa/" target="_blank">
       <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-    <a href="https://github.com/SantinoCasado" target="_blank">
-      <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
     </a>
     <a href="mailto:santinocasado05@gmail.com">
       <img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -16,228 +17,107 @@
   </p>
 </div>
 
-<h2 align="center"> 📌 About Me  </h2>
+---
 
-### 🌍 **Personal Background**
-- 🚩 I'm from Buenos Aires, Argentina  
-- 🏆 B2+ English level — connect with me on LinkedIn as **Santino Casado**  
-- ✏️ Currently studying Programming at **UTN** (Universidad Tecnológica Nacional)  
+### 👨‍💻 About Me
+- 🎓 **Graduate in Programming** from **Universidad Tecnológica Nacional (UTN-FRA)** *(GPA: 8.55/10)*, based in Buenos Aires, Argentina.
+- 🎓 **Recently started** a bachelor’s degree program in Data Science at the University of Buenos Aires (UBA) also based in Buenos Aires, Argentina.
+- 📊 Focused on **Data Analysis, Machine Learning, and Full-Stack Software Development**, combining process automation with scalable web architectures.
+- 🌐 **Languages:** Native Spanish | Upper-Intermediate English (**B2**).
+- 🚀 Open to **Junior Developer**, **Data Analyst**, or **Internship** opportunities where I can build practical, data-driven solutions.
 
-### 🎯 **Professional Goals**
-- 🤔 Actively seeking **junior developer roles** that welcome fresh talent  
-- 🚀 Open to **internships** and **entry-level positions** in software development  
-- 💼 Looking for opportunities to apply my academic knowledge in real-world projects  
+---
 
-### 🧠 **Key Skills & Qualities**
-- ⚡ **Fast Learner** — Quickly adapt to new technologies and frameworks  
-- 🤝 **Team Player** — Strong collaboration and communication skills  
-- 🎯 **Adaptable** — Comfortable working in dynamic environments  
-- 🔍 **Problem Solver** — Enjoy tackling complex challenges with creative solutions  
-- 📚 **Self-Motivated** — Continuously learning through online courses and personal projects  
+### 🛠️ Tech Stack
 
-### 🎮 **Personal Interests**
-- 🎮 Passionate about **video games** and interactive entertainment  
-- 🛠️ Love building **personal projects** to experiment with new technologies  
-- 🏗️ Enjoy creating **practical applications** that solve real-world problems  
-- 📖 Always exploring new programming concepts and industry trends  
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,ts,js,html,css,bash&theme=dark" alt="Languages" />
+</p>
 
-<br clear="both">
+**Frameworks & Data Libraries**
+<p>
+  <img src="https://skillicons.dev/icons?i=angular,nestjs,nodejs,express,bootstrap,opencv&theme=dark" alt="Frameworks" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=sequelize&logoColor=white" alt="Sequelize" />
+</p>
 
-<h2 align="center">🛠️ Languages & Technologies</h2>
+**Databases, DevOps & Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,docker,git,github,linux&theme=dark" alt="Databases and Tools" />
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+</p>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,mysql,mongodb,git,html,css,js&theme=dark" alt="Tech Skills" />
-</div>
+---
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="100">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" alt="Python" />
-        <br><strong>Python</strong>
-        <br><sub>Intermediate</sub>
-      </td>
-      <td align="center" width="100">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="48" height="48" alt="Java" />
-        <br><strong>Java</strong>
-        <br><sub>Intermediate</sub>
-      </td>
-      <td align="center" width="100">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL" />
-        <br><strong>MySQL</strong>
-        <br><sub>Beginner/Int.</sub>
-      </td>
-      <td align="center" width="100">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="48" height="48" alt="MongoDB" />
-        <br><strong>MongoDB</strong>
-        <br><sub>Beginner/Int.</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="100">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git" />
-        <br><strong>Git</strong>
-        <br><sub>Beginner/Int.</sub>
-      </td>
-      <td align="center" width="100">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" />
-        <br><strong>HTML5</strong>
-        <br><sub>Intermediate</sub>
-      </td>
-      <td align="center" width="100">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" />
-        <br><strong>CSS3</strong>
-        <br><sub>Intermediate</sub>
-      </td>
-      <td align="center" width="100">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
-        <br><strong>JavaScript</strong>
-        <br><sub>Intermediate</sub>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="100">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" width="48" height="48" alt="Bash" />
-        <br><strong>Bash</strong>
-        <br><sub>Beginner/Int.</sub>
-      </td>
-      <td colspan="3"></td>
-    </tr>
-  </table>
-</div>
-
-<h2 align="center">📊 GitHub Stats</h2>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SantinoCasado&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SantinoCasado&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=SantinoCasado&theme=radical&hide_border=true" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SantinoCasado&theme=react-dark&hide_border=true" alt="Activity Graph" />
-</div>
-
-<h2 align="center">🔥 Featured Projects</h2>
+### 🔥 Featured Projects
 
 <div align="center">
   <table>
     <tr>
-      <td width="50%">
-        <h3 align="center">🚗 Vehicle Management System</h3>
-        <div align="center">  
-          <a href="https://github.com/SantinoCasado/Casado.Santino.Final.Java.2024" target="_blank">
-            <img src="https://github-readme-stats.vercel.app/api/pin/?username=SantinoCasado&repo=Casado.Santino.Final.Java.2024&theme=radical&hide_border=true" alt="Java Vehicle Management"/>
-          </a>
-        </div>
+      <td width="50%" valign="top">
+        <h3 align="center">🌐 Aura — Full-Stack Social Network</h3>
         <p align="center">
-          <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
-          <img src="https://img.shields.io/badge/JavaFX-FF6C37?style=for-the-badge&logo=java&logoColor=white"/>
+          <img src="https://img.shields.io/badge/Angular_21-DD0031?style=flat-square&logo=angular&logoColor=white"/>
+          <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
+          <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+          <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
         </p>
-        <p align="center"><em>Complete vehicle rental management system with JavaFX GUI</em></p>
+        <p align="center"><em>Full-stack social platform featuring an interactive feed, likes/comments system, PWA support, and a real-time admin analytics dashboard.</em></p>
+        <p align="center"><a href="https://github.com/SantinoCasado"><strong>🔗 View Repository</strong></a></p>
       </td>
-      <td width="50%">
-        <h3 align="center">🐧 Linux VM Project</h3>
-        <div align="center">
-          <a href="https://github.com/SantinoCasado/TP_AySO_Integral_ILoveLinux" target="_blank">
-            <img src="https://github-readme-stats.vercel.app/api/pin/?username=SantinoCasado&repo=TP_AySO_Integral_ILoveLinux&theme=radical&hide_border=true" alt="Linux VM"/>
-          </a>
-        </div>
+      <td width="50%" valign="top">
+        <h3 align="center">🧬 Cancer Cell Malignancy Predictor</h3>
         <p align="center">
-          <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-          <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white"/>
+          <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+          <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
+          <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+          <img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat-square"/>
         </p>
-        <p align="center"><em>Virtual machine setup and configuration using Git Bash</em></p>
+        <p align="center"><em>Supervised Machine Learning classification model to predict tumor malignancy from cellular features, including EDA, data cleaning, and metric evaluation.</em></p>
+        <p align="center"><a href="https://github.com/SantinoCasado"><strong>🔗 View Repository</strong></a></p>
       </td>
     </tr>
     <tr>
-      <td width="50%">
-        <h3 align="center">🏓 Retro Ping Pong Game</h3>
-        <div align="center">
-          <a href="https://github.com/SantinoCasado/UTNFRA_TP2_PingPong_WindowsForEver" target="_blank">
-            <img src="https://github-readme-stats.vercel.app/api/pin/?username=SantinoCasado&repo=UTNFRA_TP2_PingPong_WindowsForEver&theme=radical&hide_border=true" alt="Ping Pong Game"/>
-          </a>
-        </div>
+      <td width="50%" valign="top">
+        <h3 align="center">🖥️ Interactive Retro OS Portfolio</h3>
         <p align="center">
-          <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-          <img src="https://img.shields.io/badge/Pygame-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+          <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
+          <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
+          <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
         </p>
-        <p align="center"><em>Classic retro ping pong game built with Python and Pygame</em></p>
+        <p align="center"><em>Windows XP/7-inspired web portfolio with draggable window management, bilingual support (ES/EN), project search engine, and playable classic games.</em></p>
+        <p align="center"><a href="https://portafolio-casado-santino.vercel.app/" target="_blank"><strong>🚀 Live Demo</strong></a> • <a href="https://github.com/SantinoCasado"><strong>🔗 Repo</strong></a></p>
       </td>
-      <td width="50%">
-        <h3 align="center">🎯 Terminal Hangman Game</h3>
-        <div align="center">
-          <a href="https://github.com/SantinoCasado/UTNFRA_TP2_Ahorcado_WindowsForEver" target="_blank">
-            <img src="https://github-readme-stats.vercel.app/api/pin/?username=SantinoCasado&repo=UTNFRA_TP2_Ahorcado_WindowsForEver&theme=radical&hide_border=true" alt="Hangman Game"/>
-          </a>
-        </div>
+      <td width="50%" valign="top">
+        <h3 align="center">🚗 Vehicle Inventory Management System</h3>
         <p align="center">
-          <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-          <img src="https://img.shields.io/badge/Terminal-000000?style=for-the-badge&logo=windows-terminal&logoColor=white"/>
+          <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=java&logoColor=white"/>
+          <img src="https://img.shields.io/badge/JavaFX-FF6C37?style=flat-square&logo=java&logoColor=white"/>
+          <img src="https://img.shields.io/badge/OOP-4EAA25?style=flat-square"/>
         </p>
-        <p align="center"><em>Interactive hangman game played directly in the terminal</em></p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%">
-        <h3 align="center">👨‍💻 Interactive Profile Website</h3>
-        <div align="center">
-          <a href="https://github.com/SantinoCasado/Profile_HTML" target="_blank">
-            <img src="https://github-readme-stats.vercel.app/api/pin/?username=SantinoCasado&repo=Profile_HTML&theme=radical&hide_border=true" alt="Profile Website"/>
-          </a>
-        </div>
-        <p align="center">
-          <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-          <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-          <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-        </p>
-        <p align="center"><em>Personal presentation website with HTML, CSS and JavaScript</em></p>
-      </td>
-      <td>
-        <h3 align="center">🎯 Terminal Hangman Game</h3>
-        <div align="center">
-          <a href="https://github.com/SantinoCasado/UTNFRA_TP2_Ahorcado_WindowsForEver" target="_blank">
-            <img src="https://github-readme-stats.vercel.app/api/pin/?username=SantinoCasado&repo=UTNFRA_TP2_Ahorcado_WindowsForEver&theme=radical&hide_border=true" alt="Hangman Game"/>
-          </a>
-        </div>
-        <p align="center">
-          <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-          <img src="https://img.shields.io/badge/Terminal-000000?style=for-the-badge&logo=windows-terminal&logoColor=white"/>
-        </p>
-        <p align="center"><em>Interactive hangman game played directly in the terminal</em></p>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%">
-        <h3 align="center">👨‍💻 Interactive web site - Hardware / Software</h3>
-        <div align="center">
-          <a href="https://github.com/SantinoCasado/console.log-nota-4-Estamos-hasta-las-manos.TP" target="_blank">
-            <img src="https://github-readme-stats.vercel.app/api/pin/?username=SantinoCasado&repo=Profile_HTML&theme=radical&hide_border=true" alt="Profile Website"/>
-          </a>
-        </div>
-        <p align="center">
-          <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-          <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-          <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-        </p>
-        <p align="center"><em>Full stack proyect, developed by me and Thiago Patricio Fernanzed Lado</em></p>
+        <p align="center"><em>Desktop management application built with JavaFX, SceneBuilder, and FXML for handling multi-category vehicle inventories (cars, motorcycles, trucks).</em></p>
+        <p align="center"><a href="https://github.com/SantinoCasado/Casado.Santino.Final.Java.2024" target="_blank"><strong>🔗 View Repository</strong></a></p>
       </td>
     </tr>
   </table>
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=SantinoCasado&style=for-the-badge&color=red" alt="Profile Views" />
 </div>
 
 ---
 
+### 📊 GitHub Activity
+
 <div align="center">
-  <h3>💫 Let's Connect and Build Something Amazing Together! 💫</h3>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SantinoCasado&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SantinoCasado&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+</div>
+
+<br>
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=SantinoCasado&style=for-the-badge&color=red" alt="Profile Views" />
 </div>
